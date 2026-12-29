@@ -35,7 +35,7 @@ _styles: >
 
 3. **Chen, Y.,** Hwang K, Ponce de Leon, R. Entrepreneurial Storytelling and Audience Evaluation among Formerly Incarcerated Entrepreneurs. (R&R at *Strategic Management Journal*)
 
-4. Doering, L., Sterling A., and **Chen, Y.,** Gender, Feedback, and Persistence: Evidence from Academic Research Grants. (Under Review at *American Sociological Review*)
+4. Doering, L., Sterling A., and **Chen, Y.,** Gender, Feedback, and Persistence: Evidence from Academic Research Grants. (Under Review)
 
 # Job Market Paper
 ## Misfit or Maverick? Stigma Disclosure and Audience Evaluation of Neurodivergent Entrepreneurs
