@@ -29,7 +29,7 @@ _styles: >
 ---
 # Publication and Paper Under Review
 
-1. Chatman, J., Choi V., **Chen, Y,**, & Gelfand M. Organizational Culture and Firm Performance under Volatility: Evidence from Glassdoor. (2026, *Academy of Management Discoveries*)
+1. Chatman, J., Choi V., **Chen, Y,** & Gelfand M. Organizational Culture and Firm Performance under Volatility: Evidence from Glassdoor. (2026, *Academy of Management Discoveries*)
 
 2. Ingram, P., and **Chen, Y**. Paradox of Concealment: Incidence and Consequences of Concealing Lower-Class Identities. (Second-round R&R at *American Journal of Sociology*)
 
